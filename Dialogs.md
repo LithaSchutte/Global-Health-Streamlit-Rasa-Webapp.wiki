@@ -17,7 +17,7 @@ In the dialog flow, only the core parts of the conversation is captured, and err
 ![image](https://github.com/user-attachments/assets/519f4ae3-4d84-4d75-95e6-4413350a2702)
 ---
 ### Dialog 3:
-![image](https://github.com/user-attachments/assets/9e076569-78bb-4636-b5bf-7ca2352d2e33)
+![image](https://github.com/user-attachments/assets/6fa21a9f-4e38-41ec-8eee-732e1d858eda)
 ---
 ### Dialog 4:
 ![image](https://github.com/user-attachments/assets/f60a66f9-6332-4743-b999-91329377ca3d)
