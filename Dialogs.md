@@ -4,8 +4,7 @@
 
 
 ## High-Level Dialog Flow
-
-![High_Level_Dialog_Flow.drawio](uploads/fbfd0da76dad3a5e80d6ab9f8a9af037/High_Level_Dialog_Flow.drawio.png)
+![image](https://github.com/user-attachments/assets/05068217-5309-4bee-aca4-e599b3f2f288)
 
 In the dialog flow, only the core parts of the conversation is captured, and error handling and other nicities are excluded for simplicity.
 
