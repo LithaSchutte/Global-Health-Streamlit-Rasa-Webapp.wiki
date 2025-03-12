@@ -14,7 +14,7 @@
   - Uses the app to compare countries’ health data and analyse trends in life expectancy  
   - Values data accuracy and prefers an intuitive UI  
 
-<img src="uploads/6b6af58882e0e62d7cdb9f7657e8ded0/Agnes.png" alt="Agnes" width="300"/>
+<img src="https://github.com/user-attachments/assets/be142f15-81c8-4247-9fd0-7841dd232990" alt="Agnes" width="300"/>
 
 ### Persona 2: Florian, The Policy Maker  
 - **Age:** 45  
