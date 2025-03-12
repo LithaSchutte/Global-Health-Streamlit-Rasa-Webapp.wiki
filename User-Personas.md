@@ -65,4 +65,4 @@
   - Learns from conversations to enhance future interactions  
   - Focuses on user intent and follows predefined conversation flows while adapting to real-time input  
 
-<img src="uploads/9216d8cae4ef1d521720ed94c1af7b53/Leo2.png" alt="Leo" width="300"/>
+<img src="https://github.com/user-attachments/assets/105a68e7-9342-4ccf-95b6-4ec1c4992f0a" alt="Leo" width="300"/>
