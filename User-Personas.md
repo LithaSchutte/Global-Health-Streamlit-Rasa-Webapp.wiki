@@ -31,7 +31,7 @@
   - Views data summaries and trends for countries/regions  
   - Values simple, actionable insights  
 
-<img src="uploads/460d09a2e9b9800023f78a0879dd8557/Florian.png" alt="Florian" width="300"/>
+<img src="https://github.com/user-attachments/assets/0a07f2af-99f7-411e-852b-9fcb3f242642" alt="Florian" width="300"/>
 
 ### Persona 3: Gabriella, The Concerned Citizen  
 - **Age:** 29  
@@ -48,7 +48,7 @@
   - Uses the app for general interest  
   - Enjoys interactive visualizations  
 
-<img src="uploads/66a2d4791eea2444277c6ee7c4c3735f/Gabriella.png" alt="Gabriella" width="300"/>
+<img src="https://github.com/user-attachments/assets/4f9db01d-2f90-4605-8d10-e722337f9dfc" alt="Gabriella" width="300"/>
 
 ### System Persona: Leo the Rasa Bot, The Conversational AI Assistant  
 - **Role:** Intelligent Chatbot powered by Rasa  
