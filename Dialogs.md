@@ -11,10 +11,10 @@ In the dialog flow, only the core parts of the conversation is captured, and err
 ## Sample Dialogs between Chatbot and Use Cases 2 and 4
 
 ### Dialog 1:
-![Group_11](uploads/29f67e7c79f86791fd2ac6528b0d2034/Group_11.png)
+![image](https://github.com/user-attachments/assets/578ca8a3-c71a-4cbf-ad48-62092e7fa9b5)
 ---
 ### Dialog 2:
-![Group_12](uploads/30c15ce7de1e6f21f6301c84d6f1a4b5/Group_12.png)
+![image](https://github.com/user-attachments/assets/519f4ae3-4d84-4d75-95e6-4413350a2702)
 ---
 ### Dialog 3:
 ![Dialog3__2_](uploads/b58e5846d1173b717553853d3456bdc8/Dialog3__2_.png)
