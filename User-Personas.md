@@ -1,0 +1,68 @@
+### Persona 1: Agnes, The Health Researcher  
+- **Age:** 34  
+- **Occupation:** Public Health Researcher  
+- **Location:** Sweden
+- **Goals:**  
+  - Analyse global health trends  
+  - Explore correlations between health indicators (e.g., obesity, air pollution) and life expectancy  
+  - Publish research to inform health policy  
+- **Needs:**  
+  - Quick access to global health data  
+  - Ability to drill down into countries/indicators  
+  - Clear data visualizations (e.g., graphs, heatmaps)  
+- **Behaviour:**  
+  - Uses the app to compare countries’ health data and analyse trends in life expectancy  
+  - Values data accuracy and prefers an intuitive UI  
+
+<img src="uploads/6b6af58882e0e62d7cdb9f7657e8ded0/Agnes.png" alt="Agnes" width="300"/>
+
+### Persona 2: Florian, The Policy Maker  
+- **Age:** 45  
+- **Occupation:** Government Policy Maker  
+- **Location:** Germany  
+- **Goals:**  
+  - Use data to shape public health policies  
+  - Understand the impact of health indicators (e.g., water access, unemployment) on life expectancy  
+  - Inform public health interventions and resource allocation  
+- **Needs:**  
+  - Simple visualizations (e.g., bar/pie charts)  
+  - Ability to compare countries to improve policies  
+- **Behaviour:**  
+  - Views data summaries and trends for countries/regions  
+  - Values simple, actionable insights  
+
+<img src="uploads/460d09a2e9b9800023f78a0879dd8557/Florian.png" alt="Florian" width="300"/>
+
+### Persona 3: Gabriella, The Concerned Citizen  
+- **Age:** 29  
+- **Occupation:** Marketing Specialist  
+- **Location:** Spain  
+- **Goals:**  
+  - Understand global health trends  
+  - Compare health indicators in Spain with other nations  
+  - Focus on the effects of environmental factors on life expectancy  
+- **Needs:**  
+  - Simple, engaging visualizations that explain trends  
+  - Interactive tools for exploring health factors and life expectancy  
+- **Behaviour:**  
+  - Uses the app for general interest  
+  - Enjoys interactive visualizations  
+
+<img src="uploads/66a2d4791eea2444277c6ee7c4c3735f/Gabriella.png" alt="Gabriella" width="300"/>
+
+### System Persona: Leo the Rasa Bot, The Conversational AI Assistant  
+- **Role:** Intelligent Chatbot powered by Rasa  
+- **Location:** Digital (Accessible globally)  
+- **Goals:**  
+  - Deliver context-aware, goal-oriented conversations  
+  - Assist users with specific tasks or information requests  
+  - Improve responses through training and user feedback  
+- **Needs:**  
+  - Clear, structured input to ensure relevant responses  
+  - Continuous updates and training for better performance  
+- **Behavior:**  
+  - Uses Rasa's NLU and dialogue management to process and respond to user queries  
+  - Learns from conversations to enhance future interactions  
+  - Focuses on user intent and follows predefined conversation flows while adapting to real-time input  
+
+<img src="uploads/9216d8cae4ef1d521720ed94c1af7b53/Leo2.png" alt="Leo" width="300"/>
