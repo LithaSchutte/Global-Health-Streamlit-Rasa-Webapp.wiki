@@ -1,1 +1,0 @@
-https://mygit.th-deg.de/mzika/global-health-and-development/-/wikis/uploads/e5edf4c7d5d76d869a386704333c1c19/Screencast.webm
